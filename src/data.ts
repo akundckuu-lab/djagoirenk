@@ -10,7 +10,7 @@ export const IMG = {
 
 export const LINKS = {
   // Ganti dengan akun Instagram resmi Djagoirenk.
-  instagram: 'https://www.instagram.com/',
+  instagram: 'https://www.instagram.com/kopidjagoirenk.hq?utm_source=ig_web_button_share_sheet&hvrq=ZDNlZDc0MzIxNw==',
   spotify: 'https://open.spotify.com/user/31ah3q3iqj7ppz4jbspipgp4gq3m?si=0c7621ce68c9443b',
   maps: 'https://maps.app.goo.gl/KQ92P4afbNuPRMww9',
 }
